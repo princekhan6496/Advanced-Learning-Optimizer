@@ -73,7 +73,6 @@ def init_db():
         )
     """)
 
-    # Default bandit arms
     actions = ["practice_topic", "watch_concept", "revise_topic", "take_break"]
     for action in actions:
         c.execute("""
