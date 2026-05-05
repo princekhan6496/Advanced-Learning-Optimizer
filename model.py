@@ -11,9 +11,8 @@ from typing import Dict, List, Tuple, Optional
 
 import db
 
-# ─────────────────────────────────────────────
+
 # CONSTANTS
-# ─────────────────────────────────────────────
 STATES = ["low", "medium", "high"]          # hidden knowledge states
 STATE_IDX = {s: i for i, s in enumerate(STATES)}
 N_STATES = len(STATES)
