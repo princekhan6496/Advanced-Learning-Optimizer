@@ -13,7 +13,7 @@ import db
 
 
 # CONSTANTS
-STATES = ["low", "medium", "high"]          # hidden knowledge states
+STATES = ["low", "medium", "high"]        
 STATE_IDX = {s: i for i, s in enumerate(STATES)}
 N_STATES = len(STATES)
 
