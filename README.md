@@ -16,7 +16,7 @@ It is designed to work entirely offline with minimal system resources.
 
 ## Core ML Components
 
-### 1. Knowledge Modeling — Hidden Markov Model (HMM)
+### 1. Knowledge Modeling: Hidden Markov Model (HMM)
 
 The system treats user knowledge as a hidden state that cannot be directly observed.
 
