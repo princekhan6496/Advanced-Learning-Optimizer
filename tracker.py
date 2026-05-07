@@ -21,10 +21,6 @@ _tracker_thread: Optional[threading.Thread] = None
 _stop_event = threading.Event()
 
 
-# ─────────────────────────────────────────────
-# PLATFORM-SPECIFIC WINDOW DETECTION
-# ─────────────────────────────────────────────
-
 def get_active_window() -> Tuple[str, str]:
     """
     Returns (app_name, window_title) for the currently focused window.
