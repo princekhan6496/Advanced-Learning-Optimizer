@@ -80,7 +80,6 @@ def init_db():
             VALUES (?, 0.0, 0, ?)
         """, (action, datetime.utcnow().isoformat()))
 
-    # Default tracking state
     c.execute("INSERT OR IGNORE INTO tracking_state (key, value) VALUES ('is_tracking', 'false')")
 
     conn.commit()
