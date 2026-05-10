@@ -14,7 +14,6 @@ import db
 import model as ml
 from utils import classify_window
 
-# Polling interval in seconds
 POLL_INTERVAL = 5.0
 
 _tracker_thread: Optional[threading.Thread] = None
