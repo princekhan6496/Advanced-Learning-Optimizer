@@ -6,9 +6,6 @@ Decision logic is entirely in model.py (ML-based).
 import re
 from typing import Tuple, Dict, List
 
-# ─────────────────────────────────────────────
-# TOPIC TAXONOMY
-# ─────────────────────────────────────────────
 
 TOPIC_KEYWORDS: Dict[str, List[str]] = {
     "Dynamic Programming": [
