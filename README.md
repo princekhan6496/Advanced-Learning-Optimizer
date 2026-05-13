@@ -185,7 +185,7 @@ This makes it practical for everyday use while still maintaining strong ML found
 
 ## Limitations
 
-* Topic detection is keyword-based (can be improved with NLP)
+* Topic detection is keyword-based(can be improved with NLP)
 * Reward signal is behavior-based, not direct learning assessment
 * Requires sufficient usage data to adapt effectively
 
