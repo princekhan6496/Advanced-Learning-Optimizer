@@ -49,7 +49,7 @@ def _get_active_window_windows() -> Tuple[str, str]:
         user32.GetWindowTextW(hwnd, buff, length + 1)
         title = buff.value or "unknown"
 
-        # Get process name
+       
         pid = ctypes.wintypes.DWORD()
         user32.GetWindowThreadProcessId(hwnd, ctypes.byref(pid))
         import psutil
