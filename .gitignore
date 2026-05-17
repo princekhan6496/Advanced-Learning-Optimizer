@@ -3,29 +3,22 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# ---------- Virtual Environment ----------
 venv/
 env/
 .venv/
 
-# ---------- Environment Files ----------
 .env
 .env.*
 
-# ---------- SQLite Database ----------
 *.db
 *.sqlite3
 
-# ---------- Logs ----------
 *.log
 
-# ---------- Streamlit ----------
 .streamlit/
 
-# ---------- VS Code ----------
 .vscode/
 
-# ---------- OS Files ----------
 .DS_Store
 Thumbs.db
 
