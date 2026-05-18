@@ -150,7 +150,6 @@ def classify_window(app_name: str, window_title: str) -> Tuple[str, str]:
     title_lower = window_title.lower().strip()
     combined = f"{app_lower} {title_lower}"
 
-    # Check distraction first (fast path)
     for kw in DISTRACTION_KEYWORDS:
         if kw in combined:
             return ("none", "distraction")
