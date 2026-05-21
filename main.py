@@ -4,7 +4,6 @@ import db
 import model
 import pandas as pd
 
-# Init DB
 db.init_db()
 
 st.set_page_config(
@@ -37,7 +36,6 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# ---------- SIDEBAR ----------
 st.sidebar.title("Settings")
 
 theme = st.sidebar.selectbox("Theme", ["Auto", "Light", "Dark"])
