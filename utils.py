@@ -137,9 +137,6 @@ LEARNING_SITES: Dict[str, str] = {
 }
 
 
-# ─────────────────────────────────────────────
-# CLASSIFICATION LOGIC
-# ─────────────────────────────────────────────
 
 def classify_window(app_name: str, window_title: str) -> Tuple[str, str]:
     """
