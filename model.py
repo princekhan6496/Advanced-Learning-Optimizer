@@ -32,12 +32,6 @@ TRANSITION_MATRIX = np.array([
     [0.05, 0.20, 0.75],   # from high  → low/med/high
 ])
 
-# Emission probabilities P(obs | state)
-# Observations encoded as (effort_level, activity_quality)
-# effort_level: 0=low(<5min), 1=med(5-20min), 2=high(>20min)
-# quality: 0=distraction, 1=passive(watching), 2=active(practice)
-# Emission matrix shape: [N_STATES, effort_levels, quality_levels] -> flattened to 6 combos
-# Simplified: single scalar observation ∈ [0,1] as learning signal
 EMISSION_MEANS = np.array([0.25, 0.55, 0.82])   # expected signal per state
 EMISSION_STDS  = np.array([0.18, 0.18, 0.15])   # std dev
 
@@ -48,9 +42,6 @@ HALF_LIFE_DAYS = {"low": 1.0, "medium": 3.0, "high": 7.0}
 UCB_C = 1.4
 
 
-# ─────────────────────────────────────────────
-# FEATURE EXTRACTION
-# ─────────────────────────────────────────────
 
 def compute_learning_signal(duration_sec: float, activity_type: str,
                              session_count: int) -> float:
