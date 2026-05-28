@@ -8,7 +8,7 @@ This system does not rely on heavy deep learning or external APIs. Instead, it c
 
 ## Overview
 
-The system observes user activity (applications and browser usage), converts it into structured learning signals, estimates knowledge state over time, and selects optimal learning actions.
+The system observe user activity (applications and browser usage), converts it into structured learning signals, estimates knowledge state over time, and selects optimal learning actions.
 
 It is designed to work entirely offline with minimal system resources.
 
