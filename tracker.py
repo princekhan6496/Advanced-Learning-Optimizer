@@ -123,10 +123,6 @@ def _get_active_window_linux() -> Tuple[str, str]:
             return ("unknown", "unknown")
 
 
-# ─────────────────────────────────────────────
-# TRACKING LOOP
-# ─────────────────────────────────────────────
-
 def _tracking_loop():
     """
     Core tracking loop. Runs in a background thread.
