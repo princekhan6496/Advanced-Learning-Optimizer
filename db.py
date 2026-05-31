@@ -1,6 +1,3 @@
-"""
-db.py - SQLite persistence layer
-"""
 import sqlite3
 import json
 import os
