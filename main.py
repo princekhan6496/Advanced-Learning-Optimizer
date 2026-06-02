@@ -54,10 +54,8 @@ elif theme == "Light":
         </style>
     """, unsafe_allow_html=True)
 
-# ---------- HEADER ----------
 st.title("Learning Optimizer Dashboard")
 
-# ---------- TRACKING CONTROL ----------
 tracking = tracker.is_tracking_active()
 
 col1, col2, col3 = st.columns([2,2,6])
@@ -78,7 +76,6 @@ with col3:
 
 st.divider()
 
-# ---------- LAYOUT ----------
 left, right = st.columns([2,1])
 
 # ---------- ACTIVITY ----------
