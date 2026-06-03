@@ -22,7 +22,6 @@ env/
 .DS_Store
 Thumbs.db
 
-# ---------- Temporary Files ----------
 *.tmp
 *.bak
 *.swp
