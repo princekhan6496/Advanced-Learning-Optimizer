@@ -26,7 +26,6 @@ Thumbs.db
 *.bak
 *.swp
 
-# ---------- Jupyter ----------
 .ipynb_checkpoints/
 
 # ---------- Build / Dist ----------
